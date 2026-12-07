@@ -1,5 +1,6 @@
 {
-  "latestVersion": "1.0.1",
-  "releaseNotes": "Action Alarm v1.0.1\n\n• Early Bird launch promo: Single license RM10 (was RM19) or Couple pack, 2 licenses for RM18 (was RM38). Buy straight from the Pro screen via WhatsApp.\n• New Feedback & Feature Ideas: 3 tabs (Feature Idea, Bug Report, Review), one message each, editable any time, with a confirmation popup.\n• The version badge now shows the exact app version.",
+  "latestVersion": "1.0.2",
+  "releaseNotes": "Action Alarm v1.0.2\n\n• Updates now download and install right inside the app, with a progress bar. No more GitHub page.\n• Old update files are deleted automatically to save storage.\n• The app checks for updates when you come back to it, and there is a new \"Check for Updates\" button in the ? guide.\n• Includes everything from v1.0.1: Early Bird packages (Single RM10, Couple RM18) and Feedback with 3 tabs.",
+  "apkUrl": "https://github.com/sigendut95/action-alarm-updates/releases/download/v1.0.2/ActionAlarm-v1.0.2-arm64.apk",
   "downloadUrl": "https://github.com/sigendut95/action-alarm-updates/releases/latest"
 }
